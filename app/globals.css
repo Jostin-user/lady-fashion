@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{--color-marine:#092B70;--color-ivoire:#FFFDF9;--color-fuchsia:#E50078;--color-dore:#D6A638;--font-titre:var(--f-titre),serif;--font-texte:var(--f-texte),sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--color-ivoire);color:var(--color-marine);font-family:var(--font-texte)}
+h1,h2,h3{font-family:var(--font-titre);line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.25rem)}
+.wrap{max-width:75rem;margin-inline:auto;padding-inline:1.25rem}
+.couture{border-top:1px solid color-mix(in srgb,var(--color-dore) 55%,transparent)}
+.btn{display:inline-block;padding:.85rem 1.5rem;font-weight:600;transition:.25s}
+.btn-rose{background:var(--color-fuchsia);color:#fff}.btn-rose:hover{background:var(--color-marine)}
+.btn-ligne{border:1px solid currentColor}.btn-ligne:hover{color:var(--color-fuchsia)}
+:focus-visible{outline:3px solid var(--color-fuchsia);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
